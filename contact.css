@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 *{
     margin: 0;
     padding: 0;
@@ -108,3 +109,115 @@ footer{
   margin-top: 70px;
 }
 
+=======
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: #f9f9f9;
+}
+
+
+
+.pre-header{
+    color: #fff;
+    background-color: #111618;
+    height: 60px;
+    padding-top: 15px;
+}
+.pre-header ul {
+    list-style: none;
+}
+.pre-header .secondary-menu li{
+display: inline-block;
+margin-left: 15px;
+
+}
+.pre-header .secondary-menu li a{
+    color: grey;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+.pre-header a::before{
+    content: "//";
+    padding: 8px;
+}
+
+
+
+.main-nav .main-menu{
+    list-style: none;
+    margin-top: 20px;
+}
+.main-nav .main-menu li{
+    display: inline-block;
+    margin-left: 15px; 
+}
+.main-nav .main-menu li a {
+    color: #767676;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+.main-nav img{
+    margin-top: 10px;
+}
+ .main-menu a::before{
+    content: "//";
+    padding: 8px;
+ }   
+ .main-nav .main-menu .dugmence a{
+    background-color:#4f33f1;
+    padding: 10px;
+    color: #fff;
+    border: 1px solid black;
+    transition: 0.2s;
+ }
+ .main-nav .main-menu .dugmence a:hover{
+    color:#4f33f1;
+    background-color: transparent;
+ }
+
+#kontaktiraj{
+display: flex;
+text-align: center;
+justify-content: center;
+font-size: 55px;
+padding-top: 100px;
+font-family:Arial, Helvetica, sans-serif
+}
+
+.col-md-3{
+  display:flex;
+  justify-content: center;
+}
+
+.slicice{
+ text-align: center;
+ margin-top: 50px;
+ padding: 20px;
+}
+
+.slicice img{
+  height: 120px;
+  width: auto;
+  margin-bottom: 15px;
+}
+
+.slicice h4{
+  font-size: 18px;
+  color: #333;
+}
+
+.nas-kontakt .row {
+    justify-content: center;
+}
+
+footer{
+  border:60px solid black;
+  background-color: black;
+  padding-top: 40px;
+  margin-top: 70px;
+}
+
+>>>>>>> 40caa0c (update sajta)
